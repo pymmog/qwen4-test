@@ -4,7 +4,7 @@ A test repository for local model and agent experiments. It was created as a tes
 
 Built as a test using:
 
-- **Model:** local `qwen4:128k`
+- **Model:** local `Qwen4-35B-A3B`
 - **Agent:** a local Hermes Agent instance
 - **Client:** the official Hermes mobile app for iOS
 
