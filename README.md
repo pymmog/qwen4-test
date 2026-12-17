@@ -10,7 +10,7 @@ Built as a test using:
 
 ## Layout
 
-- `index.html` — Qwen-styled landing page that links to every test.
+- `index.html` — editorial "field notes" landing page: experiment index plus an interactive ink flow-field plate.
 - `games/8bit-driver.html` — the first test.
 
 ## Tests
